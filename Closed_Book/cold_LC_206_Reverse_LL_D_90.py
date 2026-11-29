@@ -1,6 +1,5 @@
 from Topics_Learning.Linked_List.list_node import ListNode
 
-
 """
 Approach: Will start with two variables previopus and current where previous
 points to None and curr to heal .. and will loop through till current is there
